@@ -1,0 +1,2 @@
+# Lovable-CRM
+WebApp CRM
